@@ -1,0 +1,6 @@
+result_folder: "pretrain_256/"      # 对应 results/ 下的文件夹名
+model_epoch: 5                    # 对应 models/ 文件夹里权重文件的序号 (如 EC_100.pth)
+batch_size: 1                       # 根据显存调整，建议先用较小值
+strength_factor: 1.0                # 水印嵌入强度
+with_mask: False
+noise_layer: 'JpegTest()'           # 指定测试哪种噪声，例如 'Resize()' 或 'Identity()'
